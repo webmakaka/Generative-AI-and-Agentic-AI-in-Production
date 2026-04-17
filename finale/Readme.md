@@ -2,7 +2,7 @@
 
 ## And welcome to the AWS Bedrock AgentCore Finale
 
-![Course Image](../assets/finale.png)
+![Course Image](../img/finale.png)
 
 _If you're looking at this in Cursor, please right click on the filename in the Explorer on the left, and select "Open preview", to view it in formatted glory._
 
@@ -40,11 +40,12 @@ The AgentCore Python SDK:
 https://github.com/aws/bedrock-agentcore-sdk-python
 
 The AgentCore Starter Toolkit (CLI):  
-https://github.com/aws/bedrock-agentcore-starter-toolkit  
+https://github.com/aws/bedrock-agentcore-starter-toolkit
 
 ### Step 3 - introducing the uv project in this folder
 
-I have added just a few dependencies to this project:  
+I have added just a few dependencies to this project:
+
 - bedrock-agentcore
 - strands-agents
 - bedrock-agentcore-starter-toolkit
@@ -104,8 +105,7 @@ NOTE FROM ANDY C.:
 > `uv run agentcore configure -e first.py --region us-west-2`  
 > Once I did that, everything in the AgentCore lesson went without a hitch. It was so fun and easy!
 
-
-After you run the command (my one, or use Andy's flag if your Bedrock is in a different region):  
+After you run the command (my one, or use Andy's flag if your Bedrock is in a different region):
 
 `uv run agentcore launch`
 
@@ -113,7 +113,8 @@ And then...
 
 `uv run agentcore invoke '{"prompt": "Hello can you hear me??"}'`
 
-Goodness! Do you realize everything that happened:  
+Goodness! Do you realize everything that happened:
+
 - AgentCore built a container
 - AgentCore deployed it to ECR
 - AgentCore set up all the IAM
@@ -143,7 +144,7 @@ And then:
 
 That's tool use!!
 
-### Step 7 ###
+### Step 7
 
 And now - a new, more powerful agent - the looper!
 
@@ -316,4 +317,3 @@ What fun!
 ## AND THAT'S IT! Agent deployment in minutes.
 
 Your assignment: keep going! How about adding a NextJS frontend, add the other tool (browser automation), make this into a full personal Sidekick!
-
